@@ -1,0 +1,5 @@
+analysis_type,comparison,baseline_mae_nm,mean_delta_mae_nm,p2_5_nm,p97_5_nm,improved_conditions,wilcoxon_p,median_gain_nm,anchored_mae_nm
+Grouped OOF permutation (F2_Phys/GBR/log10),Exposure time,2205.14,4267.18,3760.99,4792.99,,,,
+Grouped OOF permutation (F2_Phys/GBR/log10),Fluid chemistry,2205.14,1874.93,1209.13,2663.59,,,,
+Grouped OOF permutation (F2_Phys/GBR/log10),Particle descriptors,2205.14,568.44,272.42,892.75,,,,
+"Paired 2-h anchor (4-24 h window, 180 pts)",F2_Phys+2h vs. F2_Phys prior,2837.83,-365.73,,,19,0.0667,551.74,2472.10

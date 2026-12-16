@@ -1,0 +1,5 @@
+evaluation_subset,n_curves,n_points,mae_nm,mae_95ci_low_nm,mae_95ci_high_nm,rmse_nm,pooled_r2,mean_residual_nm
+All 24 locked holdout curves,24,1920,178.08,120.33,259.73,291.36,0.6724,1.18
+Sensitivity excluding high-leverage DLS-ALF-F (23 curves),23,1840,145.87,,,193.69,0.8221,41.19
+Below development P90 (< 1745 nm),24,1726,143.38,,,191.61,,51.25
+Development P90 high-Dh tail (>= 1745 nm),9,194,486.84,,,716.62,,-444.24

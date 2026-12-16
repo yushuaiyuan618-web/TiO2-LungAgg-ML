@@ -1,0 +1,48 @@
+# Python byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments & IDE
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Never commit raw experimental Excel workbooks or binary artifacts
+*.xlsx
+*.xls
+*.xlsm
+*.joblib
+*.pkl
+*.zip
+figures_reproduced/
+
+# Keep local inputs, observation-level outputs and machine-specific settings out of commits.
+.env
+.env.*
+*.xlsb
+*.ods
+*.docx
+*.doc
+*.pdf
+~$*
+*.csv
+!data_processed_ml/block1_short_term_baseline_ml.csv
+!data_processed_ml/block2_corona_loco_ml.csv
+!data_processed_ml/block3_24h_cross_scale_ml.csv
+!outputs_reproduced/block1_cv_feature_ablation.csv
+!outputs_reproduced/block1_holdout_metrics_and_p90_tail.csv
+!outputs_reproduced/block1_holdout_point_predictions.csv
+!outputs_reproduced/block2_condition_errors_and_bias.csv
+!outputs_reproduced/block2_loco_model_comparison.csv
+!outputs_reproduced/block2_persistent_bias_sensitivity_grid.csv
+!outputs_reproduced/block3_grouped_permutation_and_2h_anchor.csv
+!outputs_reproduced/block3_loco_cross_scale_summary.csv
+!outputs_reproduced/block3_time_forward_extrapolation.csv

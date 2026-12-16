@@ -1,0 +1,17 @@
+corona_series,algorithm,feature_set,n_conditions,n_points,condition_weighted_mae_nm,condition_mae_sd_nm,condition_median_mae_nm,pooled_rmse_nm,pooled_r2,triggered_conditions_100nm_3min,total_bias_events_100nm_3min,total_bias_duration_min_100nm_3min,B_minus_A_nm,paired_p025_nm,paired_p975_nm,improved_conditions
+BSA,RBF-SVR,Model_A,24,1912,223.34,241.27,133.77,367.59,0.3416,15,19,218,,,,
+BSA,RBF-SVR,Model_B,24,1912,228.45,206.99,158.38,349.90,0.4034,23,29,286,5.12,-47.82,48.36,8
+BSA,RF,Model_A,24,1912,260.74,226.35,194.73,385.47,0.2760,21,26,318,,,,
+BSA,RF,Model_B,24,1912,217.22,185.81,156.85,338.95,0.4402,17,23,231,-43.51,-98.30,9.62,15
+BSA,Ridge,Model_A,24,1912,270.69,224.12,223.97,397.60,0.2297,19,22,284,,,,
+BSA,Ridge,Model_B,24,1912,255.46,189.48,211.86,368.59,0.3380,22,25,316,-15.23,-60.44,27.06,13
+BSA,Time_Baseline_Median,Model_A,24,1912,341.51,195.22,310.11,444.76,0.0361,23,24,380,,,,
+BSA,Time_Baseline_Median,Model_B,24,1912,341.51,195.22,310.11,444.76,0.0361,23,24,380,,,,
+DPPC,RBF-SVR,Model_A,16,1277,75.38,68.88,55.73,138.58,0.5158,4,4,39,,,,
+DPPC,RBF-SVR,Model_B,16,1277,66.12,49.11,50.78,122.74,0.6201,2,3,20,-9.26,-26.07,6.60,9
+DPPC,RF,Model_A,16,1277,90.62,62.83,87.13,144.65,0.4724,7,9,53,,,,
+DPPC,RF,Model_B,16,1277,84.88,68.09,72.98,146.53,0.4586,4,5,45,-5.74,-28.40,23.50,11
+DPPC,Ridge,Model_A,16,1277,87.45,63.71,82.81,141.07,0.4982,6,7,61,,,,
+DPPC,Ridge,Model_B,16,1277,86.74,55.69,75.00,135.51,0.5370,6,9,54,-0.71,-13.41,11.73,8
+DPPC,Time_Baseline_Median,Model_A,16,1277,168.26,82.30,168.05,211.57,-0.1287,13,17,204,,,,
+DPPC,Time_Baseline_Median,Model_B,16,1277,168.26,82.30,168.05,211.57,-0.1287,13,17,204,,,,
